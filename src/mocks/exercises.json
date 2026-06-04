@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ex-001",
+    "name": "Bench Press",
+    "muscleGroup": "chest",
+    "difficulty": "intermediate",
+    "description": "Classic chest exercise using a barbell on a flat bench",
+    "equipment": ["barbell", "bench"]
+  },
+  {
+    "id": "ex-002",
+    "name": "Push-ups",
+    "muscleGroup": "chest",
+    "difficulty": "beginner",
+    "description": "Bodyweight exercise for chest and triceps",
+    "equipment": ["none"]
+  },
+  {
+    "id": "ex-003",
+    "name": "Incline Dumbbell Press",
+    "muscleGroup": "chest",
+    "difficulty": "intermediate",
+    "description": "Upper chest focus using adjustable incline bench",
+    "equipment": ["dumbbells", "incline bench"]
+  },
+  {
+    "id": "ex-004",
+    "name": "Pull-ups",
+    "muscleGroup": "back",
+    "difficulty": "intermediate",
+    "description": "Bodyweight lat exercise using a pull-up bar",
+    "equipment": ["pull-up bar"]
+  },
+  {
+    "id": "ex-005",
+    "name": "Barbell Row",
+    "muscleGroup": "back",
+    "difficulty": "intermediate",
+    "description": "Compound movement for middle back thickness",
+    "equipment": ["barbell"]
+  },
+  {
+    "id": "ex-006",
+    "name": "Lat Pulldown",
+    "muscleGroup": "back",
+    "difficulty": "beginner",
+    "description": "Cable machine exercise for lat activation",
+    "equipment": ["cable machine"]
+  },
+  {
+    "id": "ex-007",
+    "name": "Overhead Press",
+    "muscleGroup": "shoulders",
+    "difficulty": "intermediate",
+    "description": "Standing barbell press for shoulder development",
+    "equipment": ["barbell"]
+  },
+  {
+    "id": "ex-008",
+    "name": "Lateral Raises",
+    "muscleGroup": "shoulders",
+    "difficulty": "beginner",
+    "description": "Dumbbell isolation for lateral deltoids",
+    "equipment": ["dumbbells"]
+  },
+  {
+    "id": "ex-009",
+    "name": "Face Pulls",
+    "muscleGroup": "shoulders",
+    "difficulty": "beginner",
+    "description": "Cable exercise for rear delts and upper back",
+    "equipment": ["cable machine"]
+  },
+  {
+    "id": "ex-010",
+    "name": "Bicep Curls",
+    "muscleGroup": "arms",
+    "difficulty": "beginner",
+    "description": "Dumbbell isolation for bicep peak",
+    "equipment": ["dumbbells"]
+  },
+  {
+    "id": "ex-011",
+    "name": "Tricep Pushdowns",
+    "muscleGroup": "arms",
+    "difficulty": "beginner",
+    "description": "Cable isolation for tricep development",
+    "equipment": ["cable machine"]
+  },
+  {
+    "id": "ex-012",
+    "name": "Hammer Curls",
+    "muscleGroup": "arms",
+    "difficulty": "beginner",
+    "description": "Neutral grip curl for brachialis and forearms",
+    "equipment": ["dumbbells"]
+  },
+  {
+    "id": "ex-013",
+    "name": "Squats",
+    "muscleGroup": "legs",
+    "difficulty": "intermediate",
+    "description": "Compound movement for quads, glutes and hamstrings",
+    "equipment": ["barbell", "squat rack"]
+  },
+  {
+    "id": "ex-014",
+    "name": "Romanian Deadlift",
+    "muscleGroup": "legs",
+    "difficulty": "intermediate",
+    "description": "Hip hinge movement for hamstring development",
+    "equipment": ["barbell"]
+  },
+  {
+    "id": "ex-015",
+    "name": "Leg Press",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "description": "Machine compound for quad focus",
+    "equipment": ["leg press machine"]
+  },
+  {
+    "id": "ex-016",
+    "name": "Lunges",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "description": "Unilateral exercise for leg strength and balance",
+    "equipment": ["dumbbells"]
+  },
+  {
+    "id": "ex-017",
+    "name": "Plank",
+    "muscleGroup": "core",
+    "difficulty": "beginner",
+    "description": "Isometric core stabilization exercise",
+    "equipment": ["none"]
+  },
+  {
+    "id": "ex-018",
+    "name": "Russian Twists",
+    "muscleGroup": "core",
+    "difficulty": "intermediate",
+    "description": "Rotational movement for obliques",
+    "equipment": ["dumbbell"]
+  },
+  {
+    "id": "ex-019",
+    "name": "Leg Raises",
+    "muscleGroup": "core",
+    "difficulty": "advanced",
+    "description": "Hanging or lying exercise for lower abs",
+    "equipment": ["pull-up bar"]
+  },
+  {
+    "id": "ex-020",
+    "name": "Cable Crunches",
+    "muscleGroup": "core",
+    "difficulty": "intermediate",
+    "description": "Weighted ab exercise for rectus abdominis",
+    "equipment": ["cable machine"]
+  }
+]
